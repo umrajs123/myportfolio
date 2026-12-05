@@ -381,7 +381,7 @@ function App() {
             <div className="skill-list" id="skills" aria-label="Tools and focus areas">
               <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span>
               <span>PHP</span><span>Laravel</span><span>Bootstrap</span><span>Tailwind CSS</span>
-              <span>MySQL</span><span>Git</span><span>WordPress</span><span>Responsive Design</span>
+              <span>MySQL</span><span>Git</span><span>GitHub</span><span>WordPress</span><span>Responsive Design</span><span>Etc.</span>
             </div>
           </div>
         </section>
