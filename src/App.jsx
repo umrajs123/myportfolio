@@ -273,6 +273,7 @@ function App() {
               <a href="#home" data-cursor="Home">Home</a>
               <a href="#about" data-cursor="About">About</a>
               <a href="#skills" data-cursor="Skills">Skills</a>
+              <a href="#education" data-cursor="Education">Education</a>
               <a href="#projects" data-cursor="Work">Work</a>
               <a href="#approach" data-cursor="Approach">Approach</a>
               <a href="#faq" data-cursor="FAQs">FAQs</a>
@@ -383,6 +384,40 @@ function App() {
               <span>PHP</span><span>Laravel</span><span>Bootstrap</span><span>Tailwind CSS</span>
               <span>MySQL</span><span>Git</span><span>GitHub</span><span>WordPress</span><span>Responsive Design</span><span>Etc.</span>
             </div>
+          </div>
+        </section>
+
+        <section className="education section-shell section-space" id="education" data-aos="fade-up">
+          <div className="education-heading">
+            <div>
+              <p className="eyebrow"><span className="eyebrow-line" /> EDUCATION</p>
+              <h2>Learning that shaped<br /><em>the way I build.</em></h2>
+            </div>
+            <p>Two degrees. One continued curiosity for how technology can solve real problems.</p>
+          </div>
+          <div className="education-grid">
+            <article className="education-card">
+              <div className="education-card-top"><span>01 / POSTGRADUATE</span><span>2020 — 2024</span></div>
+              <div>
+                <span className="education-card-mark" aria-hidden="true">MS</span>
+                <h3>Computer Science</h3>
+              </div>
+              <div className="education-card-bottom">
+                <span>University of Swat</span>
+                <span className="education-grade">CGPA <strong>3.18</strong> / 4.0</span>
+              </div>
+            </article>
+            <article className="education-card">
+              <div className="education-card-top"><span>02 / UNDERGRADUATE</span><span>2013 — 2017</span></div>
+              <div>
+                <span className="education-card-mark" aria-hidden="true">BS</span>
+                <h3>Software Engineering</h3>
+              </div>
+              <div className="education-card-bottom">
+                <span>University of Swat</span>
+                <span className="education-grade">CGPA <strong>3.38</strong> / 4.0</span>
+              </div>
+            </article>
           </div>
         </section>
 
