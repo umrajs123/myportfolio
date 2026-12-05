@@ -5,6 +5,7 @@ import portrait from './assets/adnan.jpeg'
 import campusPreview from './assets/digital-campus.jpg'
 import digitalCampusProPreview from './assets/digital-campus-pro.jpg'
 import medinovaPreview from './assets/medinova-product.webp'
+import acpsPreview from './assets/acps-preview.png'
 import akuLogo from './assets/aku-logo.png'
 import akuLogoLight from './assets/aku-logo-light.png'
 import './App.css'
@@ -403,25 +404,25 @@ function App() {
           </article>
           <article className="project-card project-card-reverse project-card-acps">
             <div className="project-copy">
-              <div className="project-meta"><span>04</span><span>WEB EXPERIENCE</span></div>
+              <div className="project-meta"><span>04</span><span>EDUCATION · WEB EXPERIENCE</span></div>
               <div>
                 <p className="project-kicker">LIVE PROJECT</p>
-                <h3>ACPS</h3>
+                <h3>Adnan College<br />of Pharmaceutical<br />Sciences</h3>
                 <p className="project-description">
-                  A dedicated web experience for ACPS, designed to make exploring
-                  the project simple and inviting.
+                  A welcoming college website introducing pharmacy education,
+                  practical learning, and the path toward a future in healthcare.
                 </p>
               </div>
               <div className="project-bottom">
-                <div className="project-tags"><span>Website</span><span>ACPS</span></div>
+                <div className="project-tags"><span>Website</span><span>Education</span></div>
                 <a className="project-link" href="https://acps-web.up.railway.app/" target="_blank" rel="noopener noreferrer" data-cursor="View">
                   Visit live site <ArrowIcon diagonal />
                 </a>
               </div>
             </div>
-            <a className="project-image-link acps-preview" href="https://acps-web.up.railway.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit ACPS website" data-cursor="Open">
-              <span className="acps-preview-mark" aria-hidden="true">ACPS<span>.</span></span>
-              <span className="image-location">ACPS · WEB EXPERIENCE</span>
+            <a className="project-image-link" href="https://acps-web.up.railway.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Adnan College of Pharmaceutical Sciences website" data-cursor="Open">
+              <img src={acpsPreview} alt="Adnan College of Pharmaceutical Sciences admissions welcome screen" className="project-image" />
+              <span className="image-location">ADNAN COLLEGE OF PHARMACEUTICAL SCIENCES</span>
               <span className="image-arrow"><ArrowIcon diagonal /></span>
             </a>
           </article>

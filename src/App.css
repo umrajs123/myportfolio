@@ -938,27 +938,6 @@ a:hover .arrow-icon {
   background: linear-gradient(135deg, #293544, #1b1d2b 75%);
 }
 
-.acps-preview {
-  display: grid;
-  place-items: center;
-  background: radial-gradient(circle at 72% 24%, #718b9a 0, transparent 38%),
-    linear-gradient(145deg, #244154, #14202d 75%);
-}
-
-.acps-preview-mark {
-  color: #f5f0e8;
-  font-family: var(--display-font);
-  font-size: clamp(4.5rem, 12vw, 10rem);
-  font-weight: 800;
-  letter-spacing: -0.1em;
-  line-height: 1;
-  transform: translateX(-0.05em);
-}
-
-.acps-preview-mark span {
-  color: #ff9a79;
-}
-
 .project-copy {
   display: flex;
   flex-direction: column;
