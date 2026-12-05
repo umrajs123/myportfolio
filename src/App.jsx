@@ -322,7 +322,7 @@ function App() {
               <p className="eyebrow"><span className="eyebrow-line" /> SELECTED WORK</p>
               <h2>Made with <em>purpose.</em></h2>
             </div>
-            <span className="project-count">03 / SELECTED PROJECTS</span>
+            <span className="project-count">04 / SELECTED PROJECTS</span>
           </div>
 
           <article className="project-card">
@@ -398,6 +398,30 @@ function App() {
             <a className="project-image-link" href="https://digitalcampuspro.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Digital Campus Pro website" data-cursor="Open">
               <img src={digitalCampusProPreview} alt="Digital Campus Pro university ERP dashboards across desktop, laptop, tablet, and mobile" className="project-image" />
               <span className="image-location">DIGITAL CAMPUS PRO · UNIVERSITY ERP</span>
+              <span className="image-arrow"><ArrowIcon diagonal /></span>
+            </a>
+          </article>
+          <article className="project-card project-card-reverse project-card-acps">
+            <div className="project-copy">
+              <div className="project-meta"><span>04</span><span>WEB EXPERIENCE</span></div>
+              <div>
+                <p className="project-kicker">LIVE PROJECT</p>
+                <h3>ACPS</h3>
+                <p className="project-description">
+                  A dedicated web experience for ACPS, designed to make exploring
+                  the project simple and inviting.
+                </p>
+              </div>
+              <div className="project-bottom">
+                <div className="project-tags"><span>Website</span><span>ACPS</span></div>
+                <a className="project-link" href="https://acps-web.up.railway.app/" target="_blank" rel="noopener noreferrer" data-cursor="View">
+                  Visit live site <ArrowIcon diagonal />
+                </a>
+              </div>
+            </div>
+            <a className="project-image-link acps-preview" href="https://acps-web.up.railway.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit ACPS website" data-cursor="Open">
+              <span className="acps-preview-mark" aria-hidden="true">ACPS<span>.</span></span>
+              <span className="image-location">ACPS · WEB EXPERIENCE</span>
               <span className="image-arrow"><ArrowIcon diagonal /></span>
             </a>
           </article>
