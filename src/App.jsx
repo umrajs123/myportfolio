@@ -165,6 +165,74 @@ function CustomCursor() {
   return <div ref={cursorRef} className="custom-cursor" aria-hidden="true" />
 }
 
+function HeroParticles() {
+  const canvasRef = useRef(null)
+
+  useEffect(() => {
+    const canvas = canvasRef.current
+    const context = canvas.getContext('2d')
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
+    let particles = []
+    let frame
+    let width = 0
+    let height = 0
+    let lastTime = 0
+
+    function draw() {
+      context.clearRect(0, 0, width, height)
+      particles.forEach((particle) => {
+        context.beginPath()
+        context.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2)
+        context.fillStyle = particle.color
+        context.fill()
+      })
+    }
+
+    function resize() {
+      const bounds = canvas.getBoundingClientRect()
+      width = bounds.width
+      height = bounds.height
+      const scale = Math.min(window.devicePixelRatio || 1, 2)
+      canvas.width = Math.round(width * scale)
+      canvas.height = Math.round(height * scale)
+      context.setTransform(scale, 0, 0, scale, 0, 0)
+      particles = Array.from({ length: Math.min(55, Math.round(width / 25)) }, (_, index) => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        radius: index % 7 === 0 ? 2 : 1.2,
+        speed: 0.08 + Math.random() * 0.12,
+        color: index % 5 === 0 ? 'rgba(211, 128, 99, 0.38)' : 'rgba(78, 78, 112, 0.25)',
+      }))
+      draw()
+    }
+
+    function animate(time) {
+      const elapsed = Math.min((time - (lastTime || time)) / 16.67, 2)
+      lastTime = time
+      particles.forEach((particle) => {
+        particle.x += particle.speed * elapsed
+        particle.y -= particle.speed * 0.35 * elapsed
+        if (particle.x > width + 4) particle.x = -4
+        if (particle.y < -4) particle.y = height + 4
+      })
+      draw()
+      frame = window.requestAnimationFrame(animate)
+    }
+
+    const observer = new ResizeObserver(resize)
+    observer.observe(canvas)
+    resize()
+    if (!reducedMotion.matches) frame = window.requestAnimationFrame(animate)
+
+    return () => {
+      observer.disconnect()
+      window.cancelAnimationFrame(frame)
+    }
+  }, [])
+
+  return <canvas ref={canvasRef} className="hero-particles" aria-hidden="true" />
+}
+
 function App() {
   const [showWelcome, setShowWelcome] = useState(true)
   const mainRef = useRef(null)
@@ -219,6 +287,7 @@ function App() {
 
         <main id="main" ref={mainRef} tabIndex={-1}>
         <section className="hero section-shell" id="home">
+          <HeroParticles />
           <div className="hero-copy">
             <p className="eyebrow"><span className="eyebrow-line" /> WEB DEVELOPER <span className="eyebrow-separator">/</span> DIGITAL CRAFT</p>
             <h1>
